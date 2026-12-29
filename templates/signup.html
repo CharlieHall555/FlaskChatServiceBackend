@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>Signup</h1>
+
+    <p class="error-message">{{session["error_message"]}}</p>
+
+    <div class="container">
+        <form action="/signup-form" method="post">
+            <label for="username-box">username</label>
+            <input name="username" id="username-box" type="text">
+            <br>
+            <label for="password-box">password</label>
+            <input name="password" id="password-box" type="text">
+            <br>
+            <input type="submit">
+        </form>
+    </div>
+
+
+
+
+    <br>
+
+    <a href="/login"> LOGIN </a>
+
+
+</body>
+
+
+</html>
